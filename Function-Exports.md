@@ -1,5 +1,4 @@
-ORP.UpdatePlayerData(player)
-
+### Updating Player Data
 ```lua
 ORP.UpdatePlayerData(player)
 ```
