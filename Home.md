@@ -1,7 +1,5 @@
 # Wiki Links
 
-***
-
 [Admin Commands](https://github.com/Dimmies/test-wiki/wiki/Admin-Commands)
 
 [Features](https://github.com/Dimmies/test-wiki/wiki/Features)
