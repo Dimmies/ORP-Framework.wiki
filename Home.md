@@ -1,1 +1,1 @@
-[https://github.com/Dimmies/test-wiki/wiki/Admin-Commands](Admin Commands)
+[Admin Commands](https://github.com/Dimmies/test-wiki/wiki/Admin-Commands)
