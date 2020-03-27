@@ -1,5 +1,3 @@
-# Admin Commands
-
 ***
 
 #### Whitelisting
