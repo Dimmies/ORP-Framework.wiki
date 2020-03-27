@@ -47,6 +47,12 @@
 
 ***
 
+#### Admin
+```
+/kick <player> <reason>
+/ban <steamid> <reason> <type> <~duration> [Bans the specified SteamID | Type = perm/p or temp/p | Duration = <number>h/d/m | Ex: /ban steamid Hacking t 1d]
+```
+
 #### Misc
 ```
 /help [Displays the Help Website - Admins are sent to this wiki page - Users are sent to the specified website in config]
