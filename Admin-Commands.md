@@ -1,5 +1,3 @@
-***
-
 #### Whitelisting
 ```
 /whitelistadd <steamid> [Add a SteamID to the Whitelist]
