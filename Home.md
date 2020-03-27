@@ -1,1 +1,1 @@
-Welcome to the test-wiki wiki!
+[https://github.com/Dimmies/test-wiki/wiki/Admin-Commands](Admin Commands)
