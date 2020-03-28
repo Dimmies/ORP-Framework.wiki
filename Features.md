@@ -1,5 +1,5 @@
 * SQL Data Saving
-* Extensive Configuration
+* Extensive Configuration [https://imgur.com/a/SLkkZu2](Example)
 * Multiple Money Types (Cash, Bank, Dirty Money)
 * Jobs and Job Ranks
 * Support for multiple Languages _(WIP)_
